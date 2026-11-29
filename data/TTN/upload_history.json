@@ -28,16 +28,28 @@
       "unit": "TTN",
       "role_name": "服勤員",
       "role_code": "TA",
-      "original_filename": "TTN_TA.xlsx",
+      "original_filename": "2026年12月份(20261206-20270109)TTC列車長勤務輪值表(Ver.0).xls",
       "folder_label": "最新版班表",
       "saved_path": "data/TTN/最新版班表/TTN_TA.xlsx",
-      "archive_path": "data/TTN/最新版班表/TTN_TA_20261122_060102_TTN_TA.xlsx",
-      "size_kb": 44.1,
-      "uploaded_at": "2026-11-22 06:01:02",
+      "archive_path": "data/TTN/最新版班表/TTN_TA_20261129_033115_2026年12月份(20261206-20270109)TTC列車長勤務輪值表(Ver.0).xls",
+      "size_kb": 58.5,
+      "uploaded_at": "2026-11-29 03:31:15",
       "operator": "ADMIN"
     }
   },
   "records": [
+    {
+      "unit": "TTN",
+      "role_name": "服勤員",
+      "role_code": "TA",
+      "original_filename": "2026年12月份(20261206-20270109)TTC列車長勤務輪值表(Ver.0).xls",
+      "folder_label": "最新版班表",
+      "saved_path": "data/TTN/最新版班表/TTN_TA.xlsx",
+      "archive_path": "data/TTN/最新版班表/TTN_TA_20261129_033115_2026年12月份(20261206-20270109)TTC列車長勤務輪值表(Ver.0).xls",
+      "size_kb": 58.5,
+      "uploaded_at": "2026-11-29 03:31:15",
+      "operator": "ADMIN"
+    },
     {
       "unit": "TTN",
       "role_name": "服勤員",
