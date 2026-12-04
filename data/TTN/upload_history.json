@@ -16,12 +16,12 @@
       "unit": "TTN",
       "role_name": "列車長",
       "role_code": "TM",
-      "original_filename": "TTN_TM.xlsx",
+      "original_filename": "公告2026年12月06日～2027年01月09日TTN列車長勤務輪值表(Ver.2).xls",
       "folder_label": "最新版班表",
       "saved_path": "data/TTN/最新版班表/TTN_TM.xlsx",
-      "archive_path": "data/TTN/最新版班表/TTN_TM_20261122_060052_TTN_TM.xlsx",
-      "size_kb": 21.9,
-      "uploaded_at": "2026-11-22 06:00:52",
+      "archive_path": "data/TTN/最新版班表/TTN_TM_20261204_100833_公告2026年12月06日～2027年01月09日TTN列車長勤務輪值表(Ver.2).xls",
+      "size_kb": 83.5,
+      "uploaded_at": "2026-12-04 10:08:33",
       "operator": "ADMIN"
     },
     "服勤員": {
@@ -38,6 +38,18 @@
     }
   },
   "records": [
+    {
+      "unit": "TTN",
+      "role_name": "列車長",
+      "role_code": "TM",
+      "original_filename": "公告2026年12月06日～2027年01月09日TTN列車長勤務輪值表(Ver.2).xls",
+      "folder_label": "最新版班表",
+      "saved_path": "data/TTN/最新版班表/TTN_TM.xlsx",
+      "archive_path": "data/TTN/最新版班表/TTN_TM_20261204_100833_公告2026年12月06日～2027年01月09日TTN列車長勤務輪值表(Ver.2).xls",
+      "size_kb": 83.5,
+      "uploaded_at": "2026-12-04 10:08:33",
+      "operator": "ADMIN"
+    },
     {
       "unit": "TTN",
       "role_name": "服勤員",
